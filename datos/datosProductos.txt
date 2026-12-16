@@ -1,0 +1,8 @@
+1;Alimento seco para perros adultos;Croquetas sabor pollo y arroz, bolsa de 15 kg;42.50;30;Pedigree;Alimento
+2;Alimento para gatos adultos;Croquetas sabor atun y salmon, bolsa de 8 kg;28.90;25; Whiskas;Alimento
+3;Collar antipulgas para perros;Proteccion contra pulgas y garrapatas por 8 meses;18.75;40; Seresto;Salud
+4;Arenero sanitario para gatos;Arena aglomerante sin aroma, bolsa de 10 kg;12.40;50;Cats Best;Higiene
+5;Juguete mordedor de goma;Hueso resistente para perros medianos y grandes;6.99;60;Kong;Juguetes
+6;Cama acolchada para mascotas;Cama suave y lavable, talla M;24.00;15;PetComfort;Accesorios
+7;Shampoo hipoalergenico;Shampoo para perros y gatos de piel sensible,500 ml;9.80;35;Pet Head;Higiene
+8;Rascador para gatos;Torre de 3 niveles con sisal y plataforma;39.99;10;Catit;Accesorios

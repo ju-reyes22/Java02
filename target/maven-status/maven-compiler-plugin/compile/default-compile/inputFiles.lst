@@ -1,0 +1,11 @@
+C:\ProyectoJava\petluxe\src\main\java\jul\App.java
+C:\ProyectoJava\petluxe\src\main\java\jul\dominio\Cliente.java
+C:\ProyectoJava\petluxe\src\main\java\jul\dominio\Productos.java
+C:\ProyectoJava\petluxe\src\main\java\jul\infraestructura\ClienteRepositorioJSON.java
+C:\ProyectoJava\petluxe\src\main\java\jul\infraestructura\ClienteRepositorioTXT.java
+C:\ProyectoJava\petluxe\src\main\java\jul\infraestructura\ProductosRepositorioJSON.java
+C:\ProyectoJava\petluxe\src\main\java\jul\infraestructura\ProductosRepositorioTXT.java
+C:\ProyectoJava\petluxe\src\main\java\jul\presentacion\ClienteConsola.java
+C:\ProyectoJava\petluxe\src\main\java\jul\presentacion\ClienteVentana.java
+C:\ProyectoJava\petluxe\src\main\java\jul\presentacion\ProductosConsola.java
+C:\ProyectoJava\petluxe\src\main\java\jul\presentacion\ProductosVentana.java

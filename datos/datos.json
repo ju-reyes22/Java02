@@ -1,0 +1,26 @@
+[
+  {
+	"cedula": "0912345678",
+	"nombre": "Ana Torres",
+	"email": "ana torres@example.com",
+	"telefono": "0999999999"
+  },
+  {
+	"cedula": "0923456789",
+	"nombre": "María Fernanda Castro Loor",
+	"email": "maria.castro@example.com",
+	"telefono": "0888888888"
+  },
+  {
+	"cedula": "0934567890",
+	"nombre": "José Luis Párraga Zambrano",
+	"email": "jose.parraga@example.com",
+	"telefono": "05555555555"
+  },
+   {
+	"cedula": "0945678901 ",
+	"nombre": "Ana Lucía Salazar Moreira",
+	"email": "ana.salazar@example.com",
+	"telefono": "04444444444"
+  }
+]

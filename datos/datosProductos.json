@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "nombre": "Alimento seco para perros adultos",
+    "descripcion": "Croquetas sabor pollo y arroz, bolsa de 15 kg",
+    "precio": 42.50,
+    "stock": 30,
+    "marca": "Pedigree",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 2,
+    "nombre": "Alimento para gatos adultos",
+    "descripcion": "Croquetas sabor atun y salmon, bolsa de 8 kg",
+    "precio": 28.90,
+    "stock": 25,
+    "marca": "Whiskas",
+    "categoria": "Alimento"
+  },
+  {
+    "id": 3,
+    "nombre": "Collar antipulgas para perros",
+    "descripcion": "Proteccion contra pulgas y garrapatas por 8 meses",
+    "precio": 18.75,
+    "stock": 40,
+    "marca": "Seresto",
+    "categoria": "Salud"
+  },
+  {
+    "id": 4,
+    "nombre": "Arenero sanitario para gatos",
+    "descripcion": "Arena aglomerante sin aroma, bolsa de 10 kg",
+    "precio": 12.40,
+    "stock": 50,
+    "marca": "Cats Best",
+    "categoria": "Higiene"
+  },
+  {
+    "id": 5,
+    "nombre": "Juguete mordedor de goma",
+    "descripcion": "Hueso resistente para perros medianos y grandes",
+    "precio": 6.99,
+    "stock": 60,
+    "marca": "Kong",
+    "categoria": "Juguetes"
+  },
+  {
+    "id": 6,
+    "nombre": "Cama acolchada para mascotas",
+    "descripcion": "Cama suave y lavable, talla M",
+    "precio": 24.00,
+    "stock": 15,
+    "marca": "PetComfort",
+    "categoria": "Accesorios"
+  },
+  {
+    "id": 7,
+    "nombre": "Shampoo hipoalergenico",
+    "descripcion": "Shampoo para perros y gatos de piel sensible, 500 ml",
+    "precio": 9.80,
+    "stock": 35,
+    "marca": "Pet Head",
+    "categoria": "Higiene"
+  },
+  {
+    "id": 8,
+    "nombre": "Rascador para gatos",
+    "descripcion": "Torre de 3 niveles con sisal y plataforma",
+    "precio": 39.99,
+    "stock": 10,
+    "marca": "Catit",
+    "categoria": "Accesorios"
+  }
+]

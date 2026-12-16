@@ -1,0 +1,11 @@
+jul\presentacion\ClienteVentana.class
+jul\App.class
+jul\dominio\Productos.class
+jul\presentacion\ClienteConsola.class
+jul\presentacion\ProductosConsola.class
+jul\infraestructura\ClienteRepositorioTXT.class
+jul\presentacion\ProductosVentana.class
+jul\infraestructura\ClienteRepositorioJSON.class
+jul\infraestructura\ProductosRepositorioTXT.class
+jul\infraestructura\ProductosRepositorioJSON.class
+jul\dominio\Cliente.class
