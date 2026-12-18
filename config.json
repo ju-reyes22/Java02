@@ -1,0 +1,6 @@
+{
+	"nombreArchivo": "datos/datosProductos.json",
+	"tipoArchivo": "JSON",
+	"tipoSalida": "Ventana", 
+	"plantillaHTML" : "formatos/plantillaHTML.txt"
+}

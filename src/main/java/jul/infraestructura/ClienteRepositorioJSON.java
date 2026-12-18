@@ -10,7 +10,7 @@ import com.google.gson.JsonParser;
 import com.google.gson.JsonElement;
 import com.google.gson.JsonObject;
 
-public class ClienteRepositorioJSON{
+public class ClienteRepositorioJSON implements ClienteRepositorio{
 	//Atributos
 	private String nombreArchivo;
 	//Constructores
@@ -18,6 +18,7 @@ public class ClienteRepositorioJSON{
 		this.nombreArchivo = nombreArchivo;
 	}
 	//Métodos 
+	@Override //indica que le metodo cumple con el contrato 
 	public List<Cliente> getAll(){
 		List<Cliente> lista = new ArrayList<>();
 		try {

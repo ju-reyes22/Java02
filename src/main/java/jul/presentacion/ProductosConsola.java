@@ -3,7 +3,6 @@ package jul.presentacion;
 import jul.dominio.Productos; 
 import java.util.List; 
 
-
 public class ProductosConsola{
 	//Atributos
 	//Constructor
@@ -20,7 +19,6 @@ public class ProductosConsola{
 									" " + productos.getStock() +
 									" " + productos.getMarca() +
 									" " + productos.getCategoria() 
-									
 			);
 		}
 	}

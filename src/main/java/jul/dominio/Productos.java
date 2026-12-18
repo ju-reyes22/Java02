@@ -3,7 +3,6 @@ package jul.dominio;
 import java.math.BigDecimal; 
 
 public class Productos{
-	
 	//Atributos
 	private String id; 
 	private String nombre; 
@@ -12,7 +11,6 @@ public class Productos{
 	private int stock;
 	private String marca; 
 	private String categoria; 
-	
 	//Constructores
 	public Productos(
 		String id, 
@@ -33,7 +31,6 @@ public class Productos{
 		this.marca = marca; 
 		this.categoria =  categoria; 
 		}
-	
 	//Métodos
 	public String getId(){return id;}
 	public String getNombre(){return nombre;}

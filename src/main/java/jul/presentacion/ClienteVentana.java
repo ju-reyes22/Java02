@@ -1,6 +1,7 @@
 package jul.presentacion; 
 
 import jul.dominio.Cliente; 
+import jul.presentacion.ClienteTabla;
 import javax.swing.*; 
 import javax.swing.table.DefaultTableModel;
 import java.util.List;
@@ -21,35 +22,17 @@ public class ClienteVentana{
 	public void show(List<Cliente> lista){
 		SwingUtilities.invokeLater(() -> dibujar(lista));
 	}
+	//Dibujar la ventana y su composicion 
 	public void dibujar(List<Cliente> lista ){
-		//Crear la ventana 
+		//Creacion de la ventana
 		JFrame ventana = new JFrame(titulo); 
 		//Configuracion de geometria
 		ventana.setSize(alto, ancho); 
 		ventana.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
 		ventana.setLocationRelativeTo(null); 
-		//configurar las columnas para la tabla 
-		String[] columnas = {
-			"cedula",
-			"nombre",
-			"email",
-			"telefono"
-		}; 
-		//Configurar el modelo de datos para la tabla
-		DefaultTableModel modelo = new DefaultTableModel(columnas,0); 
-		for(Cliente cliente: lista){
-			Object[] fila = {
-				cliente.getCedula(),
-				cliente.getNombre(),
-				cliente.getEmail(),
-				cliente.getTelefono()
-			}; 
-			modelo.addRow(fila); 
-		}
-		//Agregar la tabla a la ventana 
-		JTable tabla = new JTable(modelo); 
-		JScrollPane panel = new JScrollPane(tabla); 
-		ventana.add(panel); 
+		// Crear la ClienteTabla
+		ClienteTabla tabla = new ClienteTabla(lista);
+		ventana.add(tabla.getPanel()); 
 		ventana.setVisible(true); 
 	}
 }

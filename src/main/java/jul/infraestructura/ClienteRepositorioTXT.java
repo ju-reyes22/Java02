@@ -6,7 +6,7 @@ import java.util.ArrayList;
 import java.nio.file.Files; 
 import java.nio.file.Path; 
 
-public class ClienteRepositorioTXT {
+public class ClienteRepositorioTXT implements ClienteRepositorio{
 	//Atributos
 	private String nombreArchivo;
 	//Constructores
@@ -14,6 +14,7 @@ public class ClienteRepositorioTXT {
 		this.nombreArchivo = nombreArchivo;
 	}
 	//Métodos
+	@Override //indica que el metodo cumple con el contrato
 	public List<Cliente> getAll(){
 		List<Cliente> lista = new ArrayList<>();
 		try{
