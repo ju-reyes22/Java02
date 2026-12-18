@@ -49,6 +49,10 @@ public class ClienteFormulario {
 		
 		panel.add(lblTelefono); 
 		panel.add(txtTelefono);
+		
+		panel.add(btnGrabar); 
+		panel.add(btnBorrar);
+		
 	}
 	//Métodos
 	public JPanel getPanel(){return panel;}
