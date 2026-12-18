@@ -4,6 +4,8 @@ import jul.dominio.Productos;
 import jul.presentacion.ProductosTabla;
 import javax.swing.*; 
 import javax.swing.table.DefaultTableModel;
+import java.awt.GridLayout; 
+import java.awt.BorderLayout; 
 import java.util.List;
 
 public class ProductosVentana{
@@ -25,14 +27,25 @@ public class ProductosVentana{
 	public void dibujar(List<Productos> lista ){
 		// Creacion de la ventana
 		JFrame ventana = new JFrame(titulo); 
+		
 		//Configuracion de geometria
 		ventana.setSize(alto, ancho); 
 		ventana.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
 		ventana.setLocationRelativeTo(null); 
+		
 		//Crear la ProductosTabla
 		ProductosTabla tabla = new ProductosTabla(lista); 
-		//Agregar la tabla a la ventana 
-		ventana.add(tabla.getPanel()); 
+		
+		//Crear el formulario
+		ProductosFormulario formulario = new ProductosFormulario(); 
+		
+		//Configuracion del lienso de la ventana
+		JPanel panelIzquierdo = new JPanel(new BorderLayout()); 
+		panelIzquierdo.add(formulario.getPanel(), BorderLayout.NORTH);
+		
+		//Agregacion de los objetos a la ventana 
+		ventana.add(panelIzquierdo, BorderLayout.WEST);
+		ventana.add(tabla.getPanel(), BorderLayout.CENTER); 
 		ventana.setVisible(true); 
 	}
 } 
