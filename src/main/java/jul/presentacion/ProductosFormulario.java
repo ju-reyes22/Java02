@@ -1,5 +1,6 @@
 package jul.presentacion; 
 
+import jul.dominio.Productos;
 import javax.swing.JLabel;
 import javax.swing.JTextField;
 import javax.swing.JPanel;
@@ -10,6 +11,13 @@ import java.awt.BorderLayout;
 public class ProductosFormulario{
 	//Atributos
 	private JPanel panel; 
+	private JTextField  txtId;
+	private	JTextField txtNombre;
+	private	JTextField txtDescripcion;
+	private	JTextField txtPrecio;
+	private	JTextField txtStock;
+	private	JTextField txtMarca;
+	private	JTextField txtCategoria;
 	
 	//Constructores
 	public ProductosFormulario(){
@@ -22,20 +30,20 @@ public class ProductosFormulario{
 		JLabel lblMarca = new JLabel("Marca"); 
 		JLabel lblCategoria = new JLabel("Categoria");
 		
-		JTextField txtId = new JTextField(12);
-		JTextField txtNombre = new JTextField(12);
-		JTextField txtDescripcion = new JTextField(12);
-		JTextField txtPrecio = new JTextField(12);
-		JTextField txtStock = new JTextField(12);
-		JTextField txtMarca = new JTextField(12);
-		JTextField txtCategoria = new JTextField(12);
+		this.txtId = new JTextField(12);
+		this.txtNombre = new JTextField(30);
+		this.txtDescripcion = new JTextField(30);
+		this.txtPrecio = new JTextField(12);
+		this.txtStock = new JTextField(12);
+		this.txtMarca = new JTextField(12);
+		this.txtCategoria = new JTextField(25);
 		
 		//Creacion de botones del formulario 
 		JButton btnGrabar = new JButton("Grabar");
 		JButton btnGBorrar = new JButton("Borrar");
 		
 		//Crear y configurar el panel del formulario (filas- columnas - margen H y V )
-		this.panel = new JPanel(new GridLayout(0, 2, 5, 5));
+		this.panel = new JPanel(new GridLayout(0, 1, 5, 5));
 		
 		//Agregar los campos y los botones al panel 
 		panel.add(lblId); 
@@ -64,4 +72,14 @@ public class ProductosFormulario{
 	}
 	//Métodos
 	public JPanel getPanel(){return panel; }
+	//Consulta los datos y los devuelve en el formulario
+	public void cargarDatos(Productos productos){
+		this.txtId.setText(productos.getId()) ;
+		this.txtNombre.setText(productos.getNombre()) ;
+		this.txtDescripcion.setText(productos.getDescripcion());
+		this.txtPrecio.setText(String.valueOf(productos.getPrecio())) ;
+		this.txtStock.setText(String.valueOf(productos.getStock()));
+		this.txtMarca.setText(productos.getMarca()) ;
+		this.txtCategoria.setText(productos.getCategoria()) ;
+	}
 }

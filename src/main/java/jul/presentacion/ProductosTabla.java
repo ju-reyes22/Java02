@@ -9,9 +9,12 @@ import javax.swing.table.DefaultTableModel;
 public class ProductosTabla{
 	//Atributos
 	private JScrollPane panel; 
+	private JTable tabla; 
+	private List<Productos> lista; 
 	//Constructores
 	public ProductosTabla(List<Productos> lista){
-	//Configurar las columnas para tabla 
+		this.lista = lista;
+		//Configurar las columnas para tabla 
 		String[] columnas = {
 			"Id", 
 			"Nombre",
@@ -36,9 +39,17 @@ public class ProductosTabla{
 			modelo.addRow(fila); 
 		}
 		//Creacion de la tabla
-		JTable tabla =  new JTable(modelo);
-		panel = new JScrollPane(tabla);
+		this.tabla =  new JTable(modelo);
+		this.panel = new JScrollPane(tabla);
 	}
 	//Métodos
 	public JScrollPane getPanel(){return panel;}
+	public JTable getTabla(){return tabla;}
+	public Productos getProductoSeleccionada(){
+		int fila = tabla.getSelectedRow(); 
+		if(fila == -1)return null;
+		int indice = tabla.convertRowIndexToModel(fila);
+		
+		return lista.get(indice);
+	}
 }

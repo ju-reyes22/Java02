@@ -48,6 +48,16 @@ public class ProductosVentana{
 		//Agregacion de los objetos a la ventana 
 		ventana.add(panelIzquierdo, BorderLayout.WEST);
 		ventana.add(tabla.getPanel(), BorderLayout.CENTER); 
+		
+		//Configurar el evento click de la tabla de productos
+		tabla.getTabla().getSelectionModel().addListSelectionListener(
+			e -> {
+				if(!e.getValueIsAdjusting()){
+					Productos productos = tabla.getProductoSeleccionada();
+					if(productos != null) formulario.cargarDatos(productos);
+				}
+			}
+		);
 		ventana.setVisible(true); 
 	}
 } 
