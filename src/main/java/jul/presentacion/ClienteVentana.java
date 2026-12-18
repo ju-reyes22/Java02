@@ -4,6 +4,8 @@ import jul.dominio.Cliente;
 import jul.presentacion.ClienteTabla;
 import javax.swing.*; 
 import javax.swing.table.DefaultTableModel;
+import java.awt.GridLayout; 
+import java.awt.BorderLayout; 
 import java.util.List;
 
 public class ClienteVentana{
@@ -32,7 +34,17 @@ public class ClienteVentana{
 		ventana.setLocationRelativeTo(null); 
 		// Crear la ClienteTabla
 		ClienteTabla tabla = new ClienteTabla(lista);
-		ventana.add(tabla.getPanel()); 
+		
+		//Crear el formulario 
+		ClienteFormulario formulario = new ClienteFormulario();
+		
+		//Configuracion del lienso de la ventana
+		JPanel panelIzquierdo = new JPanel(new BorderLayout());
+		panelIzquierdo.add(formulario.getPanel(), BorderLayout.NORTH);
+		
+		// Agregacion de los objetos a la ventana
+		ventana.add(panelIzquierdo, BorderLayout.WEST);
+		ventana.add(tabla.getPanel(), BorderLayout.CENTER); 
 		ventana.setVisible(true); 
 	}
 }
