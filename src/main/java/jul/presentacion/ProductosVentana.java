@@ -6,6 +6,7 @@ import javax.swing.*;
 import javax.swing.table.DefaultTableModel;
 import java.awt.GridLayout; 
 import java.awt.BorderLayout; 
+import javax.swing.BorderFactory;
 import java.util.List;
 
 public class ProductosVentana{
@@ -41,6 +42,7 @@ public class ProductosVentana{
 		
 		//Configuracion del lienso de la ventana
 		JPanel panelIzquierdo = new JPanel(new BorderLayout()); 
+		panelIzquierdo.setBorder(BorderFactory.createEmptyBorder(40, 20, 30, 30));
 		panelIzquierdo.add(formulario.getPanel(), BorderLayout.NORTH);
 		
 		//Agregacion de los objetos a la ventana 
