@@ -47,6 +47,17 @@ public class ClienteVentana{
 		// Agregacion de los objetos a la ventana
 		ventana.add(panelIzquierdo, BorderLayout.WEST);
 		ventana.add(tabla.getPanel(), BorderLayout.CENTER); 
+		
+		//Configurar ek evento click de la tabla de cliente
+		tabla.getTabla().getSelectionModel().addListSelectionListener(
+			e -> {
+				if(!e.getValueIsAdjusting()){
+					Cliente cliente = tabla.getClienteSeleccionado();
+					if(cliente != null) formulario.cargarDatos(cliente);
+					
+				}
+			}
+		);
 		ventana.setVisible(true); 
 	}
 }

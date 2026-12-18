@@ -1,5 +1,6 @@
 package jul.presentacion; 
 
+import jul.dominio.Cliente; 
 import javax.swing.JLabel; 
 import javax.swing.JTextField; 
 import javax.swing.JPanel;
@@ -10,6 +11,10 @@ import java.awt.BorderLayout;
 public class ClienteFormulario {
 	//Atributos
 	private JPanel panel; 
+	private JTextField txtCedula;
+	private	JTextField txtNombre; 
+	private	JTextField txtEmail; 
+	private	JTextField txtTelefono; 
 	
 	//Constructores
 	
@@ -20,10 +25,10 @@ public class ClienteFormulario {
 		JLabel lblEmail = new JLabel("Email:"); 
 		JLabel lblTelefono = new JLabel("Telefono:"); 
 		
-		JTextField txtCedula = new JTextField(25);
-		JTextField txtNombre = new JTextField(25); 
-		JTextField txtEmail = new JTextField(25); 
-		JTextField txtTelefono = new JTextField(25); 
+		this.txtCedula = new JTextField(25);
+		this.txtNombre = new JTextField(25); 
+		this.txtEmail = new JTextField(25); 
+		this.txtTelefono = new JTextField(25); 
 		
 		//Creacion de botones 
 		JButton btnGrabar = new JButton("Grabar"); 
@@ -47,4 +52,11 @@ public class ClienteFormulario {
 	}
 	//Métodos
 	public JPanel getPanel(){return panel;}
+	//Consulta los datos y los devuelve en el formulario
+	public void cargarDatos(Cliente cliente){
+		this.txtCedula.setText(cliente.getCedula()); 
+		this.txtNombre.setText(cliente.getNombre()); 
+		this.txtEmail.setText(cliente.getEmail()); 
+		this.txtTelefono.setText(cliente.getTelefono()); 
+	}
 }
