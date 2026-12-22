@@ -1,19 +1,19 @@
 package jul; 
 
-import jul.dominio.Cliente;
+import jul.dominio.Productos;
 import jul.dominio.Configuracion; 
-import jul.infraestructura.ClienteRepositorio; 
-import jul.aplicacion.ClienteRepositorioFactory; 
-import jul.presentacion.ClienteVentana;
+import jul.infraestructura.ProductosRepositorio; 
+import jul.aplicacion.ProductosRepositorioFactory; 
+import jul.presentacion.ProductosVentana;
 import java.util.List; 
 import java.util.ArrayList; 
 
 public class App{
 	public static void main (String[] args){
 		Configuracion config = new Configuracion(); // Para que el constructor busque el archivo config.json 
-		ClienteRepositorio repo = ClienteRepositorioFactory.get(config.getTipoArchivo(), config.getNombreArchivo());// declara una variable local que es igual a la fabrica cuyos parametros son utilizados
-		List<Cliente> lista = repo.getAll();
-		ClienteVentana ventana = new ClienteVentana("petLuxe - Lista de clientes",1200,700);
+		ProductosRepositorio repo = ProductosRepositorioFactory.get(config);// declara una variable local que es igual a la fabrica cuyos parametros son utilizados
+		List<Productos> lista = repo.getAll();
+		ProductosVentana ventana = new ProductosVentana("petLuxe - Lista de productos",700,1200);
 		ventana.show(lista);
 	}
 }

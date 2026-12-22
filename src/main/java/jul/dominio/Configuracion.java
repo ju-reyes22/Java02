@@ -42,6 +42,4 @@ public class Configuracion{
 	public String getDBUrl() {return DBUrl; }
 	public String getDBUser() {return DBUser; }
 	public String getDBPass() {return DBPassword; }
-	
-	
 }
