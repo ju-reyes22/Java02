@@ -1,6 +1,7 @@
 package jul.presentacion; 
 
 import jul.dominio.Productos; 
+import jul.infraestructura.ProductosRepositorio;
 import jul.presentacion.ProductosTabla;
 import javax.swing.*; 
 import javax.swing.table.DefaultTableModel;
@@ -11,11 +12,13 @@ import java.util.List;
 
 public class ProductosVentana{
 	//Atributos 
+	private ProductosRepositorio repo;
 	private String titulo; 
 	private int ancho; 
 	private int alto;
 	//Constructor
-	public ProductosVentana(String titulo, int ancho, int alto){
+	public ProductosVentana(ProductosRepositorio repo, String titulo, int ancho, int alto){
+		this.repo = repo;
 		this.titulo = titulo; 
 		this.ancho = ancho; 
 		this.alto = alto; 
@@ -58,6 +61,22 @@ public class ProductosVentana{
 				}
 			}
 		);
+		//Configurar el eveento click del boton guardar
+		formulario.getBotonGrabar().addActionListener(
+			e -> {
+				try{
+					Productos productos = formulario.leerDatos();
+					if (this.repo.grabar(productos)){
+						tabla.cargarDatos(this.repo.getAll());
+					}
+					JOptionPane.showMessageDialog(ventana,"Producto grabado con éxito.");
+				}catch(Exception ex){
+					JOptionPane.showMessageDialog(ventana, "El código del producto ya existe, intente de nuevo");
+				}
+				
+			}
+		);
+		
 		ventana.setVisible(true); 
 	}
 } 

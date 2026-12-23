@@ -52,4 +52,9 @@ public class ProductosRepositorioJSON implements ProductosRepositorio{
 			throw new RuntimeException(mensaje, e);
 		}
 	}
+	@Override
+	public boolean grabar(Productos productos){
+		//TODO: Falta programar la grabacion de un producto en el archivo JSON
+		return true; 
+	}
 }

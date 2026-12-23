@@ -18,6 +18,7 @@ public class ProductosFormulario{
 	private	JTextField txtStock;
 	private	JTextField txtMarca;
 	private	JTextField txtCategoria;
+	private JButton btnGrabar;
 	
 	//Constructores
 	public ProductosFormulario(){
@@ -39,7 +40,7 @@ public class ProductosFormulario{
 		this.txtCategoria = new JTextField(25);
 		
 		//Creacion de botones del formulario 
-		JButton btnGrabar = new JButton("Grabar");
+		this.btnGrabar = new JButton("Grabar");
 		JButton btnGBorrar = new JButton("Borrar");
 		
 		//Crear y configurar el panel del formulario (filas- columnas - margen H y V )
@@ -70,9 +71,10 @@ public class ProductosFormulario{
 		panel.add(btnGrabar); 
 		panel.add(btnGBorrar); 
 	}
-	//Métodos
-	public JPanel getPanel(){return panel; }
-	//Consulta los datos y los devuelve en el formulario
+	//Métodos getters
+	public JPanel getPanel(){return this.panel; }
+	public JButton getBotonGrabar(){return this.btnGrabar;}
+	//Metodo para cargar datos de un producto  en los campos del formulario
 	public void cargarDatos(Productos productos){
 		this.txtId.setText(productos.getId()) ;
 		this.txtNombre.setText(productos.getNombre()) ;
@@ -81,5 +83,18 @@ public class ProductosFormulario{
 		this.txtStock.setText(String.valueOf(productos.getStock()));
 		this.txtMarca.setText(productos.getMarca()) ;
 		this.txtCategoria.setText(productos.getCategoria()) ;
+	}
+	//Método para leerDatos de los campos del formulario
+	public Productos leerDatos(){
+		Productos productos = new Productos(
+			this.txtId.getText(),
+			this.txtNombre.getText(),
+			this.txtDescripcion.getText(),
+			this.txtPrecio.getText(), 
+			this.txtStock.getText(),
+			this.txtMarca.getText(),
+			this.txtCategoria.getText()
+		);
+		return productos; 
 	}
 }

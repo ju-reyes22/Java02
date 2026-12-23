@@ -13,7 +13,7 @@ public class App{
 		Configuracion config = new Configuracion(); // Para que el constructor busque el archivo config.json 
 		ProductosRepositorio repo = ProductosRepositorioFactory.get(config);// declara una variable local que es igual a la fabrica cuyos parametros son utilizados
 		List<Productos> lista = repo.getAll();
-		ProductosVentana ventana = new ProductosVentana("petLuxe - Lista de productos",700,1200);
+		ProductosVentana ventana = new ProductosVentana(repo,"petLuxe - Lista de productos",700,1200);
 		ventana.show(lista);
 	}
 }
